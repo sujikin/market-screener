@@ -3,13 +3,13 @@
   "universe_key": "niftynext50",
   "universe_label": "Nifty Next 50",
   "mode": "snapshot",
-  "generated_at": "2026-12-08T02:27:00.040146+00:00",
+  "generated_at": "2026-12-08T23:42:13.847367+00:00",
   "market_data_date": "2026-12-07",
   "screened_count": 49,
   "constituent_count": 50,
   "action_counts": {
-    "HOLD": 27,
-    "EXIT": 10,
+    "HOLD": 26,
+    "EXIT": 11,
     "SELL": 6,
     "BUILD": 5,
     "SHORT": 1
