@@ -3,17 +3,17 @@
   "universe_key": "nifty50",
   "universe_label": "Nifty 50",
   "mode": "snapshot",
-  "generated_at": "2026-12-15T10:14:18.290673+00:00",
-  "market_data_date": "2026-12-15",
+  "generated_at": "2026-12-16T06:02:55.590770+00:00",
+  "market_data_date": "2026-12-16",
   "screened_count": 50,
   "constituent_count": 50,
   "action_counts": {
-    "HOLD": 25,
+    "HOLD": 27,
     "BUILD": 11,
-    "SELL": 6,
-    "EXIT": 4,
-    "CONTRA BUY": 2,
-    "SHORT": 2
+    "SELL": 5,
+    "CONTRA BUY": 4,
+    "EXIT": 2,
+    "SHORT": 1
   },
   "missing_constituents": []
 }
