@@ -2,32 +2,8 @@
   "version": 1,
   "universe_key": "nifty50",
   "provider": "yfinance_experimental",
-  "generated_at": "2026-12-21T21:13:47.684067+00:00",
+  "generated_at": "2026-12-22T19:32:45.772712+00:00",
   "tickers": {
-    "ASIANPAINT.NS": {
-      "metrics": {
-        "ROE": 21.217569178394662,
-        "ROCE": 28.222510216053802,
-        "Debt / Equity": 0.18383891886378131,
-        "Operating Margin": 15.776724843771541,
-        "Sales Growth": 5.103419559919409,
-        "Profit Growth": 17.94597011913624,
-        "P/E Ratio": 50.53508
-      },
-      "status": "Source: Yahoo annuals via yfinance. As of 2026-03-31."
-    },
-    "APOLLOHOSP.NS": {
-      "metrics": {
-        "ROE": 21.94953765458615,
-        "ROCE": 23.04724800427791,
-        "Debt / Equity": 0.8958660773620531,
-        "Operating Margin": 11.507620350000991,
-        "Sales Growth": 15.758924474626044,
-        "Profit Growth": 34.29006155335777,
-        "P/E Ratio": 61.292797
-      },
-      "status": "Source: Yahoo annuals via yfinance. As of 2026-03-31."
-    },
     "BAJAJ-AUTO.NS": {
       "metrics": {
         "ROE": 29.030273005953873,
@@ -36,7 +12,7 @@
         "Operating Margin": 20.439837850727287,
         "Sales Growth": 23.35631944982356,
         "Profit Growth": 46.68404159607248,
-        "P/E Ratio": 22.056011
+        "P/E Ratio": 22.096844
       },
       "status": "Source: Yahoo annuals via yfinance. As of 2026-03-31."
     },
@@ -48,19 +24,7 @@
         "Operating Margin": null,
         "Sales Growth": 4.014464440245839,
         "Profit Growth": -5.953496528796358,
-        "P/E Ratio": 14.53094
-      },
-      "status": "Source: Yahoo annuals via yfinance. As of 2026-03-31."
-    },
-    "ADANIENT.NS": {
-      "metrics": {
-        "ROE": 14.066969867095317,
-        "ROCE": 13.557115653548523,
-        "Debt / Equity": 1.3175228712174525,
-        "Operating Margin": 8.398404237900774,
-        "Sales Growth": 2.62921147456835,
-        "Profit Growth": 32.96294909209287,
-        "P/E Ratio": 48.622322
+        "P/E Ratio": 14.557028
       },
       "status": "Source: Yahoo annuals via yfinance. As of 2026-03-31."
     },
@@ -72,19 +36,43 @@
         "Operating Margin": 45.05091805326188,
         "Sales Growth": 27.10533405216613,
         "Profit Growth": 15.45124505175207,
-        "P/E Ratio": 30.42211
+        "P/E Ratio": 30.338787
       },
       "status": "Source: Yahoo annuals via yfinance. As of 2026-03-31."
     },
-    "BAJAJFINSV.NS": {
+    "ASIANPAINT.NS": {
       "metrics": {
-        "ROE": 13.040975613261041,
-        "ROCE": 13.900901090517806,
-        "Debt / Equity": 4.638108006576905,
-        "Operating Margin": 36.62029861444667,
-        "Sales Growth": 13.209034682091794,
-        "Profit Growth": 10.466947164830804,
-        "P/E Ratio": 27.731602
+        "ROE": 21.217569178394662,
+        "ROCE": 28.222510216053802,
+        "Debt / Equity": 0.18383891886378131,
+        "Operating Margin": 15.776724843771541,
+        "Sales Growth": 5.103419559919409,
+        "Profit Growth": 17.94597011913624,
+        "P/E Ratio": 49.24693
+      },
+      "status": "Source: Yahoo annuals via yfinance. As of 2026-03-31."
+    },
+    "APOLLOHOSP.NS": {
+      "metrics": {
+        "ROE": 21.94953765458615,
+        "ROCE": 23.04724800427791,
+        "Debt / Equity": 0.8958660773620531,
+        "Operating Margin": 11.507620350000991,
+        "Sales Growth": 15.758924474626044,
+        "Profit Growth": 34.29006155335777,
+        "P/E Ratio": 61.3918
+      },
+      "status": "Source: Yahoo annuals via yfinance. As of 2026-03-31."
+    },
+    "ADANIENT.NS": {
+      "metrics": {
+        "ROE": 14.066969867095317,
+        "ROCE": 13.557115653548523,
+        "Debt / Equity": 1.3175228712174525,
+        "Operating Margin": 8.398404237900774,
+        "Sales Growth": 2.62921147456835,
+        "Profit Growth": 32.96294909209287,
+        "P/E Ratio": 48.354298
       },
       "status": "Source: Yahoo annuals via yfinance. As of 2026-03-31."
     },
@@ -96,19 +84,19 @@
         "Operating Margin": null,
         "Sales Growth": 19.15054724382613,
         "Profit Growth": 14.302174203110743,
-        "P/E Ratio": 31.19609
+        "P/E Ratio": 30.698677
       },
       "status": "Source: Yahoo annuals via yfinance. As of 2026-03-31."
     },
-    "BEL.NS": {
+    "BAJAJFINSV.NS": {
       "metrics": {
-        "ROE": 27.57823766781462,
-        "ROCE": 36.66540800960825,
-        "Debt / Equity": 0.0027288291672068602,
-        "Operating Margin": 28.222741597190304,
-        "Sales Growth": 16.161388377596634,
-        "Profit Growth": 13.916533870531284,
-        "P/E Ratio": 48.702858
+        "ROE": 13.040975613261041,
+        "ROCE": 13.900901090517806,
+        "Debt / Equity": 4.638108006576905,
+        "Operating Margin": 36.62029861444667,
+        "Sales Growth": 13.209034682091794,
+        "Profit Growth": 10.466947164830804,
+        "P/E Ratio": 27.459574
       },
       "status": "Source: Yahoo annuals via yfinance. As of 2026-03-31."
     },
@@ -120,7 +108,7 @@
         "Operating Margin": 32.14968943863853,
         "Sales Growth": 21.960028950453562,
         "Profit Growth": -20.446058987784635,
-        "P/E Ratio": 40.41884
+        "P/E Ratio": 39.879757
       },
       "status": "Source: Yahoo annuals via yfinance. As of 2026-03-31."
     },
@@ -132,7 +120,19 @@
         "Operating Margin": 61.11109961832456,
         "Sales Growth": 63.45601114515071,
         "Profit Growth": 88.32482332621862,
-        "P/E Ratio": 57.31088
+        "P/E Ratio": 57.28281
+      },
+      "status": "Source: Yahoo annuals via yfinance. As of 2026-03-31."
+    },
+    "BEL.NS": {
+      "metrics": {
+        "ROE": 27.57823766781462,
+        "ROCE": 36.66540800960825,
+        "Debt / Equity": 0.0027288291672068602,
+        "Operating Margin": 28.222741597190304,
+        "Sales Growth": 16.161388377596634,
+        "Profit Growth": 13.916533870531284,
+        "P/E Ratio": 48.685715
       },
       "status": "Source: Yahoo annuals via yfinance. As of 2026-03-31."
     },
@@ -144,7 +144,7 @@
         "Operating Margin": 17.20551980481909,
         "Sales Growth": 2.232388859727265,
         "Profit Growth": null,
-        "P/E Ratio": 40.715237
+        "P/E Ratio": 42.226562
       },
       "status": "Source: Yahoo annuals via yfinance. As of 2026-03-31."
     },
@@ -156,7 +156,7 @@
         "Operating Margin": 14.920534749488738,
         "Sales Growth": 3.194126591610733,
         "Profit Growth": -24.218307866440295,
-        "P/E Ratio": 39.505806
+        "P/E Ratio": 39.333134
       },
       "status": "Source: Yahoo annuals via yfinance. As of 2026-03-31."
     },
@@ -168,19 +168,7 @@
         "Operating Margin": 18.800793039014362,
         "Sales Growth": -0.459328573319233,
         "Profit Growth": -12.424709441674004,
-        "P/E Ratio": 7.1462874
-      },
-      "status": "Source: Yahoo annuals via yfinance. As of 2026-03-31."
-    },
-    "ETERNAL.NS": {
-      "metrics": {
-        "ROE": 1.1941856860857791,
-        "ROCE": 3.2725908282623943,
-        "Debt / Equity": 0.14822466107165913,
-        "Operating Margin": -0.11588551247148848,
-        "Sales Growth": 168.55703206046536,
-        "Profit Growth": -30.55028462998102,
-        "P/E Ratio": 757.3585
+        "P/E Ratio": 7.17307
       },
       "status": "Source: Yahoo annuals via yfinance. As of 2026-03-31."
     },
@@ -192,7 +180,19 @@
         "Operating Margin": 21.172646785910192,
         "Sales Growth": 24.044122128100433,
         "Profit Growth": 16.491707572595704,
-        "P/E Ratio": 38.20815
+        "P/E Ratio": 38.45712
+      },
+      "status": "Source: Yahoo annuals via yfinance. As of 2026-03-31."
+    },
+    "ETERNAL.NS": {
+      "metrics": {
+        "ROE": 1.1941856860857791,
+        "ROCE": 3.2725908282623943,
+        "Debt / Equity": 0.14822466107165913,
+        "Operating Margin": -0.11588551247148848,
+        "Sales Growth": 168.55703206046536,
+        "Profit Growth": -30.55028462998102,
+        "P/E Ratio": 750.8491
       },
       "status": "Source: Yahoo annuals via yfinance. As of 2026-03-31."
     },
@@ -204,7 +204,7 @@
         "Operating Margin": 31.36448856651094,
         "Sales Growth": 11.18192302763658,
         "Profit Growth": -4.301322599194939,
-        "P/E Ratio": 21.47803
+        "P/E Ratio": 21.350792
       },
       "status": "Source: Yahoo annuals via yfinance. As of 2026-03-31."
     },
@@ -216,19 +216,7 @@
         "Operating Margin": 9.654966968730793,
         "Sales Growth": 18.152770085835677,
         "Profit Growth": 34.02344508970014,
-        "P/E Ratio": 42.646736
-      },
-      "status": "Source: Yahoo annuals via yfinance. As of 2026-03-31."
-    },
-    "HDFCLIFE.NS": {
-      "metrics": {
-        "ROE": 11.280739590657902,
-        "ROCE": 10.967593051463263,
-        "Debt / Equity": 0.17459607403910185,
-        "Operating Margin": 2.3917044060981887,
-        "Sales Growth": 1.7072444726254552,
-        "Profit Growth": 5.605195436321667,
-        "P/E Ratio": 62.333683
+        "P/E Ratio": 42.373703
       },
       "status": "Source: Yahoo annuals via yfinance. As of 2026-03-31."
     },
@@ -240,7 +228,7 @@
         "Operating Margin": null,
         "Sales Growth": 5.233348971764045,
         "Profit Growth": 4.645094945377807,
-        "P/E Ratio": 19.003283
+        "P/E Ratio": 18.900547
       },
       "status": "Source: Yahoo annuals via yfinance. As of 2026-03-31."
     },
@@ -252,43 +240,19 @@
         "Operating Margin": 10.62980097765363,
         "Sales Growth": 15.282436602710318,
         "Profit Growth": -16.31148053246672,
-        "P/E Ratio": 10.667904
+        "P/E Ratio": 10.685297
       },
       "status": "Source: Yahoo annuals via yfinance. As of 2026-03-31."
     },
-    "ITC.NS": {
+    "HDFCLIFE.NS": {
       "metrics": {
-        "ROE": 29.030243651927023,
-        "ROCE": 38.83365191126388,
-        "Debt / Equity": 0.033091288739202813,
-        "Operating Margin": 28.46690251601181,
-        "Sales Growth": 10.170649743826885,
-        "Profit Growth": -40.45618236934057,
-        "P/E Ratio": 20.147257
-      },
-      "status": "Source: Yahoo annuals via yfinance. As of 2026-03-31."
-    },
-    "ICICIBANK.NS": {
-      "metrics": {
-        "ROE": 16.014889088091117,
-        "ROCE": null,
-        "Debt / Equity": 0.571853421694851,
-        "Operating Margin": null,
-        "Sales Growth": 9.130659855140054,
-        "Profit Growth": 6.228801510304038,
-        "P/E Ratio": 19.948421
-      },
-      "status": "Source: Yahoo annuals via yfinance. As of 2026-03-31."
-    },
-    "INFY.NS": {
-      "metrics": {
-        "ROE": 31.565909199180602,
-        "ROCE": 43.38049640322043,
-        "Debt / Equity": 0.0988146331493971,
-        "Operating Margin": 20.284750471276915,
-        "Sales Growth": 4.570213207449292,
-        "Profit Growth": 4.9081697276757446,
-        "P/E Ratio": 14.846871
+        "ROE": 11.280739590657902,
+        "ROCE": 10.967593051463263,
+        "Debt / Equity": 0.17459607403910185,
+        "Operating Margin": 2.3917044060981887,
+        "Sales Growth": 1.7072444726254552,
+        "Profit Growth": 5.605195436321667,
+        "P/E Ratio": 62.038013
       },
       "status": "Source: Yahoo annuals via yfinance. As of 2026-03-31."
     },
@@ -300,7 +264,31 @@
         "Operating Margin": 21.283427436867903,
         "Sales Growth": 5.120010435690061,
         "Profit Growth": 41.233918677810124,
-        "P/E Ratio": 48.29707
+        "P/E Ratio": 47.79085
+      },
+      "status": "Source: Yahoo annuals via yfinance. As of 2026-03-31."
+    },
+    "ICICIBANK.NS": {
+      "metrics": {
+        "ROE": 16.014889088091117,
+        "ROCE": null,
+        "Debt / Equity": 0.571853421694851,
+        "Operating Margin": null,
+        "Sales Growth": 9.130659855140054,
+        "Profit Growth": 6.228801510304038,
+        "P/E Ratio": 19.894388
+      },
+      "status": "Source: Yahoo annuals via yfinance. As of 2026-03-31."
+    },
+    "INFY.NS": {
+      "metrics": {
+        "ROE": 31.565909199180602,
+        "ROCE": 43.38049640322043,
+        "Debt / Equity": 0.0988146331493971,
+        "Operating Margin": 20.284750471276915,
+        "Sales Growth": 4.570213207449292,
+        "Profit Growth": 4.9081697276757446,
+        "P/E Ratio": 14.888149
       },
       "status": "Source: Yahoo annuals via yfinance. As of 2026-03-31."
     },
@@ -312,7 +300,19 @@
         "Operating Margin": 12.102601283634193,
         "Sales Growth": 5.147092492967455,
         "Profit Growth": -132.9535434806569,
-        "P/E Ratio": 25.628422
+        "P/E Ratio": 25.295645
+      },
+      "status": "Source: Yahoo annuals via yfinance. As of 2026-03-31."
+    },
+    "ITC.NS": {
+      "metrics": {
+        "ROE": 29.030243651927023,
+        "ROCE": 38.83365191126388,
+        "Debt / Equity": 0.033091288739202813,
+        "Operating Margin": 28.46690251601181,
+        "Sales Growth": 10.170649743826885,
+        "Profit Growth": -40.45618236934057,
+        "P/E Ratio": 20.207497
       },
       "status": "Source: Yahoo annuals via yfinance. As of 2026-03-31."
     },
@@ -324,55 +324,7 @@
         "Operating Margin": 65.20923586640328,
         "Sales Growth": 71.9733125786256,
         "Profit Growth": -3.2054024891633954,
-        "P/E Ratio": 77.75665
-      },
-      "status": "Source: Yahoo annuals via yfinance. As of 2026-03-31."
-    },
-    "JSWSTEEL.NS": {
-      "metrics": {
-        "ROE": 24.85783825028265,
-        "ROCE": 18.26019933037831,
-        "Debt / Equity": 1.1901592156157237,
-        "Operating Margin": 12.58694128430474,
-        "Sales Growth": 9.859972515756054,
-        "Profit Growth": 536.8721461187215,
-        "P/E Ratio": 11.182287
-      },
-      "status": "Source: Yahoo annuals via yfinance. As of 2026-03-31."
-    },
-    "MARUTI.NS": {
-      "metrics": {
-        "ROE": 14.434389629698096,
-        "ROCE": 19.03398391907027,
-        "Debt / Equity": 0.0009565466519467357,
-        "Operating Margin": 8.067162713565647,
-        "Sales Growth": 19.882547592421833,
-        "Profit Growth": 1.2365346684873313,
-        "P/E Ratio": 31.71713
-      },
-      "status": "Source: Yahoo annuals via yfinance. As of 2026-03-31."
-    },
-    "M&M.NS": {
-      "metrics": {
-        "ROE": 20.10030727913405,
-        "ROCE": 16.41091026080658,
-        "Debt / Equity": 1.4389731713434522,
-        "Operating Margin": 15.181848397095182,
-        "Sales Growth": 24.594073376493505,
-        "Profit Growth": 32.25089140002011,
-        "P/E Ratio": 20.359919
-      },
-      "status": "Source: Yahoo annuals via yfinance. As of 2026-03-31."
-    },
-    "KOTAKBANK.NS": {
-      "metrics": {
-        "ROE": 11.388853420958771,
-        "ROCE": null,
-        "Debt / Equity": 0.5263792141059039,
-        "Operating Margin": null,
-        "Sales Growth": -0.8942197210215019,
-        "Profit Growth": -12.826996667719726,
-        "P/E Ratio": 24.099724
+        "P/E Ratio": 76.72243
       },
       "status": "Source: Yahoo annuals via yfinance. As of 2026-03-31."
     },
@@ -384,19 +336,55 @@
         "Operating Margin": 9.469394177218271,
         "Sales Growth": 11.785627630536284,
         "Profit Growth": 6.961976071199852,
-        "P/E Ratio": 32.780624
+        "P/E Ratio": 32.80696
       },
       "status": "Source: Yahoo annuals via yfinance. As of 2026-03-31."
     },
-    "MAXHEALTH.NS": {
+    "JSWSTEEL.NS": {
       "metrics": {
-        "ROE": 14.332728853558564,
-        "ROCE": 14.814942512973516,
-        "Debt / Equity": 0.3236698388238918,
-        "Operating Margin": 22.420149400784624,
-        "Sales Growth": 19.13633996636532,
-        "Profit Growth": 34.06792579098041,
-        "P/E Ratio": 79.30914
+        "ROE": 24.85783825028265,
+        "ROCE": 18.26019933037831,
+        "Debt / Equity": 1.1901592156157237,
+        "Operating Margin": 12.58694128430474,
+        "Sales Growth": 9.859972515756054,
+        "Profit Growth": 536.8721461187215,
+        "P/E Ratio": 11.308683
+      },
+      "status": "Source: Yahoo annuals via yfinance. As of 2026-03-31."
+    },
+    "KOTAKBANK.NS": {
+      "metrics": {
+        "ROE": 11.388853420958771,
+        "ROCE": null,
+        "Debt / Equity": 0.5263792141059039,
+        "Operating Margin": null,
+        "Sales Growth": -0.8942197210215019,
+        "Profit Growth": -12.826996667719726,
+        "P/E Ratio": 23.829935
+      },
+      "status": "Source: Yahoo annuals via yfinance. As of 2026-03-31."
+    },
+    "MARUTI.NS": {
+      "metrics": {
+        "ROE": 14.434389629698096,
+        "ROCE": 19.03398391907027,
+        "Debt / Equity": 0.0009565466519467357,
+        "Operating Margin": 8.067162713565647,
+        "Sales Growth": 19.882547592421833,
+        "Profit Growth": 1.2365346684873313,
+        "P/E Ratio": 31.846762
+      },
+      "status": "Source: Yahoo annuals via yfinance. As of 2026-03-31."
+    },
+    "M&M.NS": {
+      "metrics": {
+        "ROE": 20.10030727913405,
+        "ROCE": 16.41091026080658,
+        "Debt / Equity": 1.4389731713434522,
+        "Operating Margin": 15.181848397095182,
+        "Sales Growth": 24.594073376493505,
+        "Profit Growth": 32.25089140002011,
+        "P/E Ratio": 20.322525
       },
       "status": "Source: Yahoo annuals via yfinance. As of 2026-03-31."
     },
@@ -408,7 +396,7 @@
         "Operating Margin": 20.198765054313856,
         "Sales Growth": 14.912015938239323,
         "Profit Growth": 34.17959272459549,
-        "P/E Ratio": 61.186363
+        "P/E Ratio": 61.938534
       },
       "status": "Source: Yahoo annuals via yfinance. As of 2025-03-31."
     },
@@ -420,7 +408,19 @@
         "Operating Margin": 12.356051870573301,
         "Sales Growth": -0.15277027272517757,
         "Profit Growth": 14.351054776890932,
-        "P/E Ratio": 5.4765153
+        "P/E Ratio": 5.5184336
+      },
+      "status": "Source: Yahoo annuals via yfinance. As of 2026-03-31."
+    },
+    "MAXHEALTH.NS": {
+      "metrics": {
+        "ROE": 14.332728853558564,
+        "ROCE": 14.814942512973516,
+        "Debt / Equity": 0.3236698388238918,
+        "Operating Margin": 22.420149400784624,
+        "Sales Growth": 19.13633996636532,
+        "Profit Growth": 34.06792579098041,
+        "P/E Ratio": 79.97169
       },
       "status": "Source: Yahoo annuals via yfinance. As of 2026-03-31."
     },
@@ -432,19 +432,7 @@
         "Operating Margin": 20.49660636520722,
         "Sales Growth": -0.4004665509998349,
         "Profit Growth": 15.498201299094971,
-        "P/E Ratio": 10.610243
-      },
-      "status": "Source: Yahoo annuals via yfinance. As of 2026-03-31."
-    },
-    "RELIANCE.NS": {
-      "metrics": {
-        "ROE": 9.246063769509453,
-        "ROCE": 11.924439723130869,
-        "Debt / Equity": 0.44025087663020035,
-        "Operating Margin": 11.283798545099588,
-        "Sales Growth": 9.747524833288441,
-        "Profit Growth": 15.97605099931082,
-        "P/E Ratio": 20.39452
+        "P/E Ratio": 10.571999
       },
       "status": "Source: Yahoo annuals via yfinance. As of 2026-03-31."
     },
@@ -456,7 +444,19 @@
         "Operating Margin": 54.646397706796094,
         "Sales Growth": 2.053947037407146,
         "Profit Growth": 2.6190224618334383,
-        "P/E Ratio": 15.309989
+        "P/E Ratio": 15.410448
+      },
+      "status": "Source: Yahoo annuals via yfinance. As of 2026-03-31."
+    },
+    "RELIANCE.NS": {
+      "metrics": {
+        "ROE": 9.246063769509453,
+        "ROCE": 11.924439723130869,
+        "Debt / Equity": 0.44025087663020035,
+        "Operating Margin": 11.283798545099588,
+        "Sales Growth": 9.747524833288441,
+        "Profit Growth": 15.97605099931082,
+        "P/E Ratio": 20.386265
       },
       "status": "Source: Yahoo annuals via yfinance. As of 2026-03-31."
     },
@@ -468,7 +468,7 @@
         "Operating Margin": 2.306872236105308,
         "Sales Growth": -4.275353308936774,
         "Profit Growth": 2.361911076119836,
-        "P/E Ratio": 67.69463
+        "P/E Ratio": 66.058205
       },
       "status": "Source: Yahoo annuals via yfinance. As of 2026-03-31."
     },
@@ -480,7 +480,7 @@
         "Operating Margin": null,
         "Sales Growth": 5.847013616753145,
         "Profit Growth": 7.397300658448809,
-        "P/E Ratio": 11.054404
+        "P/E Ratio": 11.087067
       },
       "status": "Source: Yahoo annuals via yfinance. As of 2026-03-31."
     },
@@ -492,7 +492,7 @@
         "Operating Margin": null,
         "Sales Growth": 15.055855919599221,
         "Profit Growth": 4.92305695522838,
-        "P/E Ratio": 14.442811
+        "P/E Ratio": 14.448334
       },
       "status": "Source: Yahoo annuals via yfinance. As of 2026-03-31."
     },
@@ -504,7 +504,7 @@
         "Operating Margin": 23.2540978727393,
         "Sales Growth": 11.190138010941366,
         "Profit Growth": 5.03594094266285,
-        "P/E Ratio": 45.178833
+        "P/E Ratio": 47.04595
       },
       "status": "Source: Yahoo annuals via yfinance. As of 2026-03-31."
     },
@@ -516,19 +516,7 @@
         "Operating Margin": 10.714706391141045,
         "Sales Growth": 15.166786806899642,
         "Profit Growth": 20.636385679757836,
-        "P/E Ratio": 67.262665
-      },
-      "status": "Source: Yahoo annuals via yfinance. As of 2026-03-31."
-    },
-    "TCS.NS": {
-      "metrics": {
-        "ROE": 48.72373710370502,
-        "ROCE": 66.05477336184875,
-        "Debt / Equity": 0.10521260723610593,
-        "Operating Margin": 25.099898509855027,
-        "Sales Growth": 4.5812379564788275,
-        "Profit Growth": 1.3531604638230388,
-        "P/E Ratio": 17.308407
+        "P/E Ratio": 66.051254
       },
       "status": "Source: Yahoo annuals via yfinance. As of 2026-03-31."
     },
@@ -540,7 +528,19 @@
         "Operating Margin": 9.648460320959847,
         "Sales Growth": 6.221869603309671,
         "Profit Growth": 215.56317625149467,
-        "P/E Ratio": 17.30215
+        "P/E Ratio": 17.161291
+      },
+      "status": "Source: Yahoo annuals via yfinance. As of 2026-03-31."
+    },
+    "TCS.NS": {
+      "metrics": {
+        "ROE": 48.72373710370502,
+        "ROCE": 66.05477336184875,
+        "Debt / Equity": 0.10521260723610593,
+        "Operating Margin": 25.099898509855027,
+        "Sales Growth": 4.5812379564788275,
+        "Profit Growth": 1.3531604638230388,
+        "P/E Ratio": 17.755503
       },
       "status": "Source: Yahoo annuals via yfinance. As of 2026-03-31."
     },
@@ -552,7 +552,7 @@
         "Operating Margin": 13.003340643557909,
         "Sales Growth": 7.2225378055155565,
         "Profit Growth": 13.15770904386687,
-        "P/E Ratio": 30.765505
+        "P/E Ratio": 30.70898
       },
       "status": "Source: Yahoo annuals via yfinance. As of 2026-03-31."
     },
@@ -564,19 +564,7 @@
         "Operating Margin": 8.62486298867373,
         "Sales Growth": 44.87230382426889,
         "Profit Growth": 52.02277494755768,
-        "P/E Ratio": 59.851063
-      },
-      "status": "Source: Yahoo annuals via yfinance. As of 2026-03-31."
-    },
-    "TRENT.NS": {
-      "metrics": {
-        "ROE": 27.632845428645346,
-        "ROCE": 35.77149546577259,
-        "Debt / Equity": 0.36669539620999103,
-        "Operating Margin": 11.847141182641806,
-        "Sales Growth": 17.155920093891837,
-        "Profit Growth": 11.180433433329885,
-        "P/E Ratio": 91.72101
+        "P/E Ratio": 60.58311
       },
       "status": "Source: Yahoo annuals via yfinance. As of 2026-03-31."
     },
@@ -588,7 +576,19 @@
         "Operating Margin": -8.451883593279735,
         "Sales Growth": -8.334471474539326,
         "Profit Growth": 196.04743083003953,
-        "P/E Ratio": 6.732892
+        "P/E Ratio": 6.719488
+      },
+      "status": "Source: Yahoo annuals via yfinance. As of 2026-03-31."
+    },
+    "TRENT.NS": {
+      "metrics": {
+        "ROE": 27.632845428645346,
+        "ROCE": 35.77149546577259,
+        "Debt / Equity": 0.36669539620999103,
+        "Operating Margin": 11.847141182641806,
+        "Sales Growth": 17.155920093891837,
+        "Profit Growth": 11.180433433329885,
+        "P/E Ratio": 91.44315
       },
       "status": "Source: Yahoo annuals via yfinance. As of 2026-03-31."
     },
@@ -600,7 +600,7 @@
         "Operating Margin": 13.834231540229844,
         "Sales Growth": 16.531338962885062,
         "Profit Growth": 35.21263894845433,
-        "P/E Ratio": 39.868793
+        "P/E Ratio": 40.0514
       },
       "status": "Source: Yahoo annuals via yfinance. As of 2026-03-31."
     }
