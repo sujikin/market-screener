@@ -3,17 +3,25 @@
   "universe_key": "niftynext50",
   "universe_label": "Nifty Next 50",
   "mode": "snapshot",
-  "generated_at": "2026-12-29T20:17:42.259032+00:00",
-  "market_data_date": "2026-12-28",
+  "generated_at": "2026-12-30T23:21:08.406245+00:00",
+  "market_data_date": "2026-12-29",
   "screened_count": 49,
-  "constituent_count": 49,
+  "constituent_count": 50,
   "action_counts": {
-    "HOLD": 20,
+    "HOLD": 18,
     "BUILD": 11,
-    "CONTRA BUY": 6,
-    "SHORT": 5,
-    "EXIT": 4,
-    "SELL": 3
+    "SHORT": 8,
+    "CONTRA BUY": 5,
+    "EXIT": 5,
+    "OVERSOLD": 1,
+    "SELL": 1
   },
-  "missing_constituents": []
+  "missing_constituents": [
+    {
+      "ticker": "VAML.NS",
+      "stock": "Vedanta Aluminium Metal Ltd.",
+      "reason": "insufficient_history",
+      "history_days": 135
+    }
+  ]
 }
